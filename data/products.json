@@ -200,7 +200,7 @@
       "sizes": [],
       "image": "/images/uploads/IMG_1696.jpeg",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -431,7 +431,7 @@
       "sizes": [],
       "image": "/images/uploads/1ba27a0a-7a32-4851-8580-e01791f74baf.jpeg",
       "photos": [],
-      "isNew": false,
+      "isNew": true,
       "stock": null,
       "soldOut": false
     },
@@ -473,7 +473,7 @@
       "sizes": [],
       "image": "/images/uploads/3749848f-ffd1-40f4-aa8c-b5f0713b4c19.jpeg",
       "photos": [],
-      "isNew": false,
+      "isNew": true,
       "stock": null,
       "soldOut": false
     },
