@@ -354,7 +354,7 @@
       "photos": [
         "/images/uploads/IMG_1723.jpeg"
       ],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -375,7 +375,7 @@
         "/images/uploads/IMG_1724.jpeg",
         "/images/uploads/IMG_1725.jpeg"
       ],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
