@@ -24,7 +24,7 @@
       "sizes": [],
       "image": "/images/uploads/img_1509.jpeg",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -84,7 +84,7 @@
       ],
       "image": "/images/uploads/ad9817f0-f10d-4d0f-95e8-d462da2abbdf.png",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -98,7 +98,7 @@
       "sizes": [],
       "image": "/images/uploads/IMG_1657.png",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -140,7 +140,7 @@
       "sizes": [],
       "image": "/images/uploads/IMG_1660.png",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
@@ -256,7 +256,7 @@
       "sizes": [],
       "image": "/images/uploads/IMG_1700.jpeg",
       "photos": [],
-      "isNew": true,
+      "isNew": false,
       "stock": null,
       "soldOut": false
     },
